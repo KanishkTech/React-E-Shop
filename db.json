@@ -1,0 +1,313 @@
+{
+  "users": [
+    {
+      "id": "QjDeHGSASMSft5lr35MoD",
+      "name": "Kanishk Dabhade",
+      "email": "hidibaf468@lespedia.com",
+      "password": "234567",
+      "confirmPassword": "234567",
+      "isAdmin": true,
+      "phone": "123456790",
+      "address": "bhosari pune",
+      "cart": [
+        {
+          "product": {
+            "id": "4",
+            "title": "Mens Casual Slim Fit",
+            "price": 15.99,
+            "description": "The color could be slightly different between on the screen and in practice. Machine wash cold.",
+            "category": "men's clothing",
+            "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQguA2jJWmOcwqDXlICGPgcwxHJxQdQCJftdfPG0r4uvim2fvlMfwGAsK-6lGU1G92Kkl4z5QPOIId65lHo269Pe5YnBB8IqdBz3UxlBMB5E5W01pLWRONE"
+          },
+          "quantity": 3
+        },
+        {
+          "product": {
+            "id": "9",
+            "title": "SanDisk SSD PLUS 1TB Internal SSD",
+            "price": "1099",
+            "description": "Easy upgrade for faster boot-up, shutdown, application load, and response.",
+            "category": "electronics",
+            "image": "data:image/jpeg;base64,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"
+          },
+          "quantity": 1
+        },
+        {
+          "product": {
+            "id": "20",
+            "title": "DANVOUY Womens T Shirt Casual Cotton Short",
+            "price": 12.99,
+            "description": "95%Cotton,5%Spandex, Features: Casual, Short Sleeve, Letter Print,V-Neck,Fashion Tees, The fabric is soft and has some stretch., Occasion: Casual/Office/Beach/School/Home/Street. Season: Spring,Summer,Autumn,Winter.",
+            "category": "women's clothing",
+            "image": "https://fakestoreapi.com/img/61pHAEJ4NML._AC_UX679_t.png",
+            "rating": {
+              "rate": 3.6,
+              "count": 145
+            }
+          },
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "9aO4CNNg2zM1CW-uaPsf_",
+      "name": "Kanishk Dabhade",
+      "email": "work.kanishk@proton.me",
+      "password": "123456",
+      "confirmPassword": "123456",
+      "isAdmin": false,
+      "cart": [
+        {
+          "product": {
+            "id": "3",
+            "title": "Mens Cotton Jacket",
+            "price": 55.99,
+            "description": "great outerwear jackets for Spring/Autumn/Winter, suitable for many occasions, such as working, hiking, camping, mountain/rock climbing, cycling, traveling or other outdoors. Good gift choice for you or your family member. A warm hearted love to Father, husband or son in this thanksgiving or Christmas Day.",
+            "category": "men's clothing",
+            "image": "https://fakestoreapi.com/img/71li-ujtlUL._AC_UX679_t.png",
+            "rating": {
+              "rate": 4.7,
+              "count": 500
+            }
+          },
+          "quantity": 3
+        },
+        {
+          "product": {
+            "id": "2",
+            "title": "Mens Casual Premium Slim Fit T-Shirts ",
+            "price": 22.3,
+            "description": "Slim-fitting style, contrast raglan long sleeve, three-button henley placket, light weight & soft fabric for breathable and comfortable wearing. And Solid stitched shirts with round neck made for durability and a great fit for casual fashion wear and diehard baseball fans. The Henley style round neckline includes a three-button placket.",
+            "category": "men's clothing",
+            "image": "https://fakestoreapi.com/img/71-3HjGNDUL._AC_SY879._SX._UX._SY._UY_t.png",
+            "rating": {
+              "rate": 4.1,
+              "count": 259
+            }
+          },
+          "quantity": 1
+        }
+      ],
+      "phone": "+91---------",
+      "address": "MAHARASTRA"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "title": "Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops",
+      "price": 109.95,
+      "description": "Your perfect pack for everyday use and walks in the forest. Stash your laptop (up to 15 inches) in the padded sleeve, your everyday",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png",
+      "rating": {
+        "rate": 3.9,
+        "count": 120
+      }
+    },
+    {
+      "id": "3",
+      "title": "Mens Cotton Jacket",
+      "price": 55.99,
+      "description": "great outerwear jackets for Spring/Autumn/Winter, suitable for many occasions, such as working, hiking, camping, mountain/rock climbing, cycling, traveling or other outdoors. Good gift choice for you or your family member. A warm hearted love to Father, husband or son in this thanksgiving or Christmas Day.",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/71li-ujtlUL._AC_UX679_t.png",
+      "rating": {
+        "rate": 4.7,
+        "count": 500
+      }
+    },
+    {
+      "id": "5",
+      "title": "John Hardy Women's Legends Naga Gold & Silver Dragon Station Chain Bracelet",
+      "price": 695,
+      "description": "From our Legends Collection, the Naga was inspired by the mythical water dragon that protects the ocean's pearl. Wear facing inward to be bestowed with love and abundance, or outward for protection.",
+      "category": "jewelery",
+      "image": "https://fakestoreapi.com/img/71pWzhdJNwL._AC_UL640_QL65_ML3_t.png",
+      "rating": {
+        "rate": 4.6,
+        "count": 400
+      }
+    },
+    {
+      "id": "6",
+      "title": "Solid Gold Petite Micropave ",
+      "price": 168,
+      "description": "Satisfaction Guaranteed. Return or exchange any order within 30 days.Designed and sold by Hafeez Center in the United States. Satisfaction Guaranteed. Return or exchange any order within 30 days.",
+      "category": "jewelery",
+      "image": "https://fakestoreapi.com/img/61sbMiUnoGL._AC_UL640_QL65_ML3_t.png",
+      "rating": {
+        "rate": 3.9,
+        "count": 70
+      }
+    },
+    {
+      "id": "7",
+      "title": "White Gold Plated Princess",
+      "price": 9.99,
+      "description": "Classic Created Wedding Engagement Solitaire Diamond Promise Ring for Her. Gifts to spoil your love more for Engagement, Wedding, Anniversary, Valentine's Day...",
+      "category": "jewelery",
+      "image": "https://fakestoreapi.com/img/71YAIFU48IL._AC_UL640_QL65_ML3_t.png",
+      "rating": {
+        "rate": 3,
+        "count": 400
+      }
+    },
+    {
+      "id": "8",
+      "title": "Pierced Owl Rose Gold Plated Stainless Steel Double",
+      "price": 10.99,
+      "description": "Rose Gold Plated Double Flared Tunnel Plug Earrings. Made of 316L Stainless Steel",
+      "category": "jewelery",
+      "image": "https://fakestoreapi.com/img/51UDEzMJVpL._AC_UL640_QL65_ML3_t.png",
+      "rating": {
+        "rate": 1.9,
+        "count": 100
+      }
+    },
+    {
+      "id": "9",
+      "title": "WD 2TB Elements Portable External Hard Drive - USB 3.0 ",
+      "price": 64,
+      "description": "USB 3.0 and USB 2.0 Compatibility Fast data transfers Improve PC Performance High Capacity; Compatibility Formatted NTFS for Windows 10, Windows 8.1, Windows 7; Reformatting may be required for other operating systems; Compatibility may vary depending on user’s hardware configuration and operating system",
+      "category": "electronics",
+      "image": "https://fakestoreapi.com/img/61IBBVJvSDL._AC_SY879_t.png",
+      "rating": {
+        "rate": 3.3,
+        "count": 203
+      }
+    },
+    {
+      "id": "10",
+      "title": "SanDisk SSD PLUS 1TB Internal SSD - SATA III 6 Gb/s",
+      "price": 109,
+      "description": "Easy upgrade for faster boot up, shutdown, application load and response (As compared to 5400 RPM SATA 2.5” hard drive; Based on published specifications and internal benchmarking tests using PCMark vantage scores) Boosts burst write performance, making it ideal for typical PC workloads The perfect balance of performance and reliability Read/write speeds of up to 535MB/s/450MB/s (Based on internal testing; Performance may vary depending upon drive capacity, host device, OS and application.)",
+      "category": "electronics",
+      "image": "https://fakestoreapi.com/img/61U7T1koQqL._AC_SX679_t.png",
+      "rating": {
+        "rate": 2.9,
+        "count": 470
+      }
+    },
+    {
+      "id": "11",
+      "title": "Silicon Power 256GB SSD 3D NAND A55 SLC Cache Performance Boost SATA III 2.5",
+      "price": 109,
+      "description": "3D NAND flash are applied to deliver high transfer speeds Remarkable transfer speeds that enable faster bootup and improved overall system performance. The advanced SLC Cache Technology allows performance boost and longer lifespan 7mm slim design suitable for Ultrabooks and Ultra-slim notebooks. Supports TRIM command, Garbage Collection technology, RAID, and ECC (Error Checking & Correction) to provide the optimized performance and enhanced reliability.",
+      "category": "electronics",
+      "image": "https://fakestoreapi.com/img/71kWymZ+c+L._AC_SX679_t.png",
+      "rating": {
+        "rate": 4.8,
+        "count": 319
+      }
+    },
+    {
+      "id": "12",
+      "title": "WD 4TB Gaming Drive Works with Playstation 4 Portable External Hard Drive",
+      "price": 114,
+      "description": "Expand your PS4 gaming experience, Play anywhere Fast and easy, setup Sleek design with high capacity, 3-year manufacturer's limited warranty",
+      "category": "electronics",
+      "image": "https://fakestoreapi.com/img/61mtL65D4cL._AC_SX679_t.png",
+      "rating": {
+        "rate": 4.8,
+        "count": 400
+      }
+    },
+    {
+      "id": "13",
+      "title": "Acer SB220Q bi 21.5 inches Full HD (1920 x 1080) IPS Ultra-Thin",
+      "price": 599,
+      "description": "21. 5 inches Full HD (1920 x 1080) widescreen IPS display And Radeon free Sync technology. No compatibility for VESA Mount Refresh Rate: 75Hz - Using HDMI port Zero-frame design | ultra-thin | 4ms response time | IPS panel Aspect ratio - 16: 9. Color Supported - 16. 7 million colors. Brightness - 250 nit Tilt angle -5 degree to 15 degree. Horizontal viewing angle-178 degree. Vertical viewing angle-178 degree 75 hertz",
+      "category": "electronics",
+      "image": "https://fakestoreapi.com/img/81QpkIctqPL._AC_SX679_t.png",
+      "rating": {
+        "rate": 2.9,
+        "count": 250
+      }
+    },
+    {
+      "id": "14",
+      "title": "Samsung 49-Inch CHG90 144Hz Curved Gaming Monitor (LC49HG90DMNXZA) – Super Ultrawide Screen QLED ",
+      "price": 999.99,
+      "description": "49 INCH SUPER ULTRAWIDE 32:9 CURVED GAMING MONITOR with dual 27 inch screen side by side QUANTUM DOT (QLED) TECHNOLOGY, HDR support and factory calibration provides stunningly realistic and accurate color and contrast 144HZ HIGH REFRESH RATE and 1ms ultra fast response time work to eliminate motion blur, ghosting, and reduce input lag",
+      "category": "electronics",
+      "image": "https://fakestoreapi.com/img/81Zt42ioCgL._AC_SX679_t.png",
+      "rating": {
+        "rate": 2.2,
+        "count": 140
+      }
+    },
+    {
+      "id": "15",
+      "title": "BIYLACLESEN Women's 3-in-1 Snowboard Jacket Winter Coats",
+      "price": 56.99,
+      "description": "Note:The Jackets is US standard size, Please choose size as your usual wear Material: 100% Polyester; Detachable Liner Fabric: Warm Fleece. Detachable Functional Liner: Skin Friendly, Lightweigt and Warm.Stand Collar Liner jacket, keep you warm in cold weather. Zippered Pockets: 2 Zippered Hand Pockets, 2 Zippered Pockets on Chest (enough to keep cards or keys)and 1 Hidden Pocket Inside.Zippered Hand Pockets and Hidden Pocket keep your things secure. Humanized Design: Adjustable and Detachable Hood and Adjustable cuff to prevent the wind and water,for a comfortable fit. 3 in 1 Detachable Design provide more convenience, you can separate the coat and inner as needed, or wear it together. It is suitable for different season and help you adapt to different climates",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/51Y5NI-I5jL._AC_UX679_t.png",
+      "rating": {
+        "rate": 2.6,
+        "count": 235
+      }
+    },
+    {
+      "id": "16",
+      "title": "Lock and Love Women's Removable Hooded Faux Leather Moto Biker Jacket",
+      "price": 29.95,
+      "description": "100% POLYURETHANE(shell) 100% POLYESTER(lining) 75% POLYESTER 25% COTTON (SWEATER), Faux leather material for style and comfort / 2 pockets of front, 2-For-One Hooded denim style faux leather jacket, Button detail on waist / Detail stitching at sides, HAND WASH ONLY / DO NOT BLEACH / LINE DRY / DO NOT IRON",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/81XH0e8fefL._AC_UY879_t.png",
+      "rating": {
+        "rate": 2.9,
+        "count": 340
+      }
+    },
+    {
+      "id": "17",
+      "title": "Rain Jacket Women Windbreaker Striped Climbing Raincoats",
+      "price": 39.99,
+      "description": "Lightweight perfet for trip or casual wear---Long sleeve with hooded, adjustable drawstring waist design. Button and zipper front closure raincoat, fully stripes Lined and The Raincoat has 2 side pockets are a good size to hold all kinds of things, it covers the hips, and the hood is generous but doesn't overdo it.Attached Cotton Lined Hood with Adjustable Drawstrings give it a real styled look.",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/71HblAHs5xL._AC_UY879_-2t.png",
+      "rating": {
+        "rate": 3.8,
+        "count": 679
+      }
+    },
+    {
+      "id": "18",
+      "title": "MBJ Women's Solid Short Sleeve Boat Neck V ",
+      "price": 9.85,
+      "description": "95% RAYON 5% SPANDEX, Made in USA or Imported, Do Not Bleach, Lightweight fabric with great stretch for comfort, Ribbed on sleeves and neckline / Double stitching on bottom hem",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/71z3kpMAYsL._AC_UY879_t.png",
+      "rating": {
+        "rate": 4.7,
+        "count": 130
+      }
+    },
+    {
+      "id": "19",
+      "title": "Opna Women's Short Sleeve Moisture",
+      "price": 7.95,
+      "description": "100% Polyester, Machine wash, 100% cationic polyester interlock, Machine Wash & Pre Shrunk for a Great Fit, Lightweight, roomy and highly breathable with moisture wicking fabric which helps to keep moisture away, Soft Lightweight Fabric with comfortable V-neck collar and a slimmer fit, delivers a sleek, more feminine silhouette and Added Comfort",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/51eg55uWmdL._AC_UX679_t.png",
+      "rating": {
+        "rate": 4.5,
+        "count": 146
+      }
+    },
+    {
+      "id": "20",
+      "title": "DANVOUY Womens T Shirt Casual Cotton Short",
+      "price": 12.99,
+      "description": "95%Cotton,5%Spandex, Features: Casual, Short Sleeve, Letter Print,V-Neck,Fashion Tees, The fabric is soft and has some stretch., Occasion: Casual/Office/Beach/School/Home/Street. Season: Spring,Summer,Autumn,Winter.",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/61pHAEJ4NML._AC_UX679_t.png",
+      "rating": {
+        "rate": 3.6,
+        "count": 145
+      }
+    }
+  ]
+}
